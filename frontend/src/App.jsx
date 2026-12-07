@@ -7,7 +7,7 @@ import {
 } from "lucide-react";
 import "./App.css";
 
-const API = "http://localhost:8000";
+const API = "https://founderreach-ai-jary.onrender.com";
 
 const STATUSES = [
   "draft",
