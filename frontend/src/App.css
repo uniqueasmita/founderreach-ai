@@ -1,0 +1,123 @@
+
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Arial,sans-serif;background:#f5f6fa;color:#182033}
+button,input,textarea{font:inherit}
+.app{display:flex;min-height:100vh}
+.sidebar{width:245px;background:#151c32;color:white;padding:28px 18px;display:flex;flex-direction:column;gap:15px;flex-shrink:0}
+.sidebar h2{display:flex;align-items:center;gap:9px;font-size:22px}
+.sidebar p{color:#aab4cb;font-size:13px}
+.sidebar button{border:0;background:transparent;color:#c7cee0;padding:13px;border-radius:9px;text-align:left;display:flex;align-items:center;gap:12px;cursor:pointer}
+.sidebar button.active,.sidebar button:hover{background:#35416a;color:white}
+.sidebar-bottom{margin-top:auto;color:#929db6;font-size:12px}
+.main{padding:38px 5%;width:100%;max-width:1500px;margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:30px}
+header h1{font-size:30px;margin:8px 0}
+header p{color:#7c8497}
+.eyebrow{color:#6655d8;font-size:11px;font-weight:700;letter-spacing:2px}
+.refresh{padding:11px 15px;border:1px solid #ddd;border-radius:9px;background:white;display:flex;gap:8px;cursor:pointer}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:28px}
+.stat,.panel,.startup-card{background:white;padding:23px;border:1px solid #e9eaf0;border-radius:13px}
+.stat{display:grid;gap:10px;color:#6554cf}
+.stat span{color:#737b8e}
+.stat strong{font-size:27px;color:#182033}
+.search-box{display:flex;gap:12px;background:white;padding:14px;border:1px solid #e5e6ed;border-radius:10px;margin-bottom:28px}
+input,textarea{width:100%;padding:12px;border:1px solid #e0e2e9;border-radius:8px;margin:8px 0 18px}
+textarea{resize:vertical}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin-top:20px}
+.startup-card h3{font-size:20px;margin:15px 0}
+.startup-card p{color:#70788b;line-height:1.6}
+.startup-card small{color:#858da0}
+.tag{background:#eeebff;color:#6352d3;padding:6px 10px;border-radius:20px;font-size:11px}
+.startup-card button,.primary{background:#6354d9;color:white;border:0;border-radius:8px;padding:12px 16px;margin-top:15px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.primary:hover,.startup-card button:hover{background:#4939b5}
+.secondary{margin-left:10px;background:#263451}
+.panel{max-width:850px;margin-top:20px}
+.panel label{display:block;font-weight:600;font-size:13px}
+.section-heading{display:flex;justify-content:space-between;align-items:center}
+@media(max-width:700px){.sidebar{width:75px;padding:15px 8px}.sidebar h2{font-size:0}.sidebar p,.sidebar button:not(.active){font-size:0}.sidebar button{justify-content:center}.main{padding:20px 12px}.stats{grid-template-columns:1fr}header h1{font-size:23px}}
+
+/* Founder Profile Modal */
+
+.profile-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.profile-modal {
+  width: 100%;
+  max-width: 600px;
+  max-height: 85vh;
+  overflow-y: auto;
+  background: white;
+  padding: 28px;
+  border-radius: 12px;
+}
+
+.profile-modal h2 {
+  margin-bottom: 10px;
+}
+
+.profile-modal h3 {
+  margin-top: 22px;
+  margin-bottom: 10px;
+}
+
+.profile-modal p {
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.profile-modal a {
+  color: #6254d9;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.profile-modal a:hover {
+  text-decoration: underline;
+}
+
+/* Outreach Tracking */
+
+.outreach-history {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.outreach-history h4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.outreach-history > div {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.outreach-history p {
+  margin: 4px 0;
+}
+
+.outreach-history small {
+  color: #777;
+}
+
+.startup-card select {
+  width: 100%;
+  padding: 11px;
+  margin-top: 8px;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: white;
+  font-size: 14px;
+}
